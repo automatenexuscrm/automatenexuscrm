@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://automatenexuscrm.com/open-source/community">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./banner-light.png" />
-      <img src="./banner-light.png" alt="AutomateNexus CRM: the open-source GoHighLevel alternative" />
+      <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="./banner-light.webp" />
+      <img src="./banner-light.webp" alt="AutomateNexus CRM: the open-source GoHighLevel alternative" />
     </picture>
   </a>
 </p>
