@@ -12,6 +12,6 @@
 
 The CRM for agencies and small businesses: contacts, deals, inbox, calling and texting, campaigns, booking, invoices, workflows, a client portal, white-label, and an AI team that waits for your yes.
 
-**The Community edition is open source (AGPL-3.0)** and free to run on your own servers. ⭐ Star [**automatenexus-crm**](https://github.com/automatenexuscrm/automatenexus-crm) to hear when the code lands.
+**The Community edition is open source (AGPL-3.0)**: the core CRM, free to run on your own servers. White-label, the AI team and the agency tools are not part of it; they come with a self-hosted licence or a Cloud plan. ⭐ Star [**automatenexus-crm**](https://github.com/automatenexuscrm/automatenexus-crm) to hear when the code lands.
 
 [Website](https://automatenexuscrm.com) · [Community edition](https://automatenexuscrm.com/open-source/community) · [Docs](https://automatenexuscrm.com/docs) · [Roadmap](https://automatenexuscrm.com/roadmap) · [Changelog](https://automatenexuscrm.com/changelog) · [Discord](https://discord.gg/Q28YKTWpGt) · [YouTube](https://www.youtube.com/@AutomateNexusCRM) · [X](https://x.com/amcrm_) · [LinkedIn](https://www.linkedin.com/company/automatenexus-crm)
